@@ -33,7 +33,6 @@
 | [`zmzai-theme`](https://github.com/zmzai-cloud/zmzai-theme) | [@zmzai/theme](https://www.npmjs.com/package/@zmzai/theme) `v0.9.16` — 全品牌设计系统 · 53 组件 |
 | [`zmzai-db`](https://github.com/zmzai-cloud/zmzai-db) | 产品线共享的 Mongoose 数据模型包 |
 | [`zmzai-contracts`](https://github.com/zmzai-cloud/zmzai-contracts) | 生态共享事件契约（usage.recorded / span.closed） |
-| [`zmzai-bridge-protocol`](https://github.com/zmzai-cloud/zmzai-bridge-protocol) | 桌面端 ↔ 云端 wire contract |
 
 ## 🛠 平台设施
 
@@ -43,8 +42,6 @@
 | [`zmzai-auth`](https://github.com/zmzai-cloud/zmzai-auth) | 产品线单点登录服务 | 🔐 鉴权 |
 | [`zmzai-sandbox`](https://github.com/zmzai-cloud/zmzai-sandbox) | 受限代码执行层与 Sandbox Runner | 📦 沙箱 |
 | [`zmzai-billing`](https://github.com/zmzai-cloud/zmzai-billing) | 计量计费中台 — usage 账本 + entitlement + Paddle | 💰 结算 |
-| [`zmzai-bridge`](https://github.com/zmzai-cloud/zmzai-bridge) | 云端桥接端点 — 反向隧道终结 + 会话路由 | 🌉 桥接 |
-| [`zmzai-client`](https://github.com/zmzai-cloud/zmzai-client) | Electron 桌面桥 — 本机执行端点 + 审批 + 审计 | 💻 客户端 |
 | [`zmzai-status`](https://github.com/zmzai-cloud/zmzai-status) | 全站状态页 — 健康探测 + 翻转告警 | 📡 状态 |
 
 ## 🏗 技术栈
