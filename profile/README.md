@@ -4,26 +4,28 @@
 
 **自托管 AI 产品系统 — 内核 · 平台 · 产品**
 
-[官网](https://zmzai.cloud) · [Lectern 工作台](https://lectern.zmzai.cloud) · [muzhi 知识站](https://muzhi.zmzai.cloud)
+[生态 Wiki](https://github.com/zmzai-cloud/.github/tree/main/wiki) · [官网](https://zmzai.cloud) · [ZMZAI Code](https://lectern.zmzai.cloud) · [WorkOS](https://workos.zmzai.cloud) · [牧之](https://muzhi.zmzai.cloud)
 
 </div>
 
 ---
 
-知末智云（zmzai.cloud）是一套可独立部署的自托管 AI 产品系统，长成三层：**内核**负责会话、权限、工具与协议，**平台**负责模型、身份、执行与结算，**产品**把能力交付到桌面和浏览器。所有产品共享同一套身份、数据模型与视觉语言。
+知末智云（zmzai.cloud）提供可自托管的 AI 应用与服务。你可以用 ZMZAI Code 维护本地项目，在 WorkOS 整理对话和待办，用牧之交付课程，或在 Arena 比较策略。
+
+第一次来？从 [按任务选择产品](https://github.com/zmzai-cloud/.github/tree/main/wiki) 开始，或查看 [系统架构与数据归属](https://github.com/zmzai-cloud/.github/blob/main/wiki/Architecture.md) 和 [仓库索引](https://github.com/zmzai-cloud/.github/blob/main/wiki/Repositories.md)。
 
 ## 🧩 产品
 
 | 仓库 | 说明 | 角色 |
 |------|------|------|
 | [`zmzai-cloud`](https://github.com/zmzai-cloud/zmzai-cloud) | 产品矩阵主站与工作区入口 | 🏠 主站 |
-| [`zmzai-lectern`](https://github.com/zmzai-cloud/zmzai-lectern) | 桌面 Agent 工作台（Web / Electron 同构） | 🖥 工作台 |
+| [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | ZMZAI Code · 中文桌面编程工作台 | 🖥 工作台 |
 | [`zmzai-agent`](https://github.com/zmzai-cloud/zmzai-agent) | Agent 编排、审批与工具执行工作台 | 🤖 智能体 |
 | [`zmzai-arena`](https://github.com/zmzai-cloud/zmzai-arena) | AI 投研竞技场 — 仿真回测 · 排行榜 · 赛季对决 | 🏟 竞技场 |
 | [`muzhi`](https://github.com/zmzai-cloud/muzhi) | 牧之 · 自托管知识付费站与内容交付 | 📚 知识站 |
 | [`zmzai-data`](https://github.com/zmzai-cloud/zmzai-data) | 统一行情服务（A 股 + 加密日线 / 报价） | 📈 行情 |
-| [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | 个人工作台方向（产品占位 / 视觉底盘） | 💼 工作面 |
-| [`zmzai-lectern-site`](https://github.com/zmzai-cloud/zmzai-lectern-site) | Lectern 官网与下载页 | 🌐 官网 |
+| [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | WorkOS · 对话、笔记、待办与全局搜索 | 💼 工作面 |
+| [`zmzai-code-site`](https://github.com/zmzai-cloud/zmzai-code-site) | ZMZAI Code 官网与下载页 | 🌐 官网 |
 
 ## 🧠 内核与协议
 
@@ -41,8 +43,8 @@
 | [`relay`](https://github.com/zmzai-cloud/relay) | 自托管 LLM API 中转站 — OpenAI 兼容 · 多渠道路由 · 按 token 计费 | 🔄 模型 |
 | [`zmzai-auth`](https://github.com/zmzai-cloud/zmzai-auth) | 产品线单点登录服务 | 🔐 鉴权 |
 | [`zmzai-sandbox`](https://github.com/zmzai-cloud/zmzai-sandbox) | 受限代码执行层与 Sandbox Runner | 📦 沙箱 |
-| [`zmzai-billing`](https://github.com/zmzai-cloud/zmzai-billing) | 计量计费中台 — usage 账本 + entitlement + Paddle | 💰 结算 |
-| [`zmzai-status`](https://github.com/zmzai-cloud/zmzai-status) | 全站状态页 — 健康探测 + 翻转告警 | 📡 状态 |
+| [`zmzai-billing`](https://github.com/zmzai-cloud/zmzai-billing) | 计量与权益方向（暂无公开代码） | 💰 结算 |
+| [`zmzai-status`](https://github.com/zmzai-cloud/zmzai-status) | 服务状态展示方向（暂无公开代码） | 📡 状态 |
 
 ## 🏗 技术栈
 
