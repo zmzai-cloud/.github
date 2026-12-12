@@ -12,7 +12,7 @@ flowchart LR
   E -->|通过| F["审查并采纳"]
 ```
 
-[下载与安装](https://lectern.zmzai.cloud/download.html) · [应用源码](https://github.com/zmzai-cloud/zmzai-code) · [版本记录](https://github.com/zmzai-cloud/zmzai-code/releases) · [官网源码](https://github.com/zmzai-cloud/zmzai-code-site)
+[下载与安装](https://lectern.zmzai.cloud/download.html) · [应用源码](https://github.com/zmzai-cloud/zmzai-code) · [版本记录](https://github.com/zmzai-cloud/zmzai-code/releases) · [官网源码](https://github.com/zmzai-cloud/zmzai-code/tree/main/website)
 
 公开下载面向 Apple Silicon Mac。请先阅读对应版本的签名说明和校验步骤。首次使用建议选一份熟悉、能在本机运行测试的项目，并保存已有修改。使用 Muzhi 账号登录，确认 Relay 模型可用。
 

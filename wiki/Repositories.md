@@ -2,15 +2,14 @@
 
 # 改一处功能，应该从哪个仓库开始？
 
-截至 2026-12-12，组织有 **18 个公开仓库**。下表按维护职责编排。16 个有可读的仓库内容，其中包括组织主页和本文档。另 2 个只有公开说明。
+截至 2026-12-12，组织的 18 个公开仓库中，**15 个在维护范围内，3 个已归档**。下表按职责列出维护入口。历史仓库见[归档记录](Repositories.md#归档记录)。
 
 ## 产品和入口
 
 | 仓库 | 主要职责 | 典型改动 |
 | --- | --- | --- |
 | [zmzai-cloud](https://github.com/zmzai-cloud/zmzai-cloud) | 品牌主站与产品导航 | 修改产品入口和工作区链接 |
-| [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | macOS 编程工作台 | 处理本机项目、登录、桌面更新和测试输出 |
-| [zmzai-code-site](https://github.com/zmzai-cloud/zmzai-code-site) | Code 官网与使用指南 | 核对安装包版本、下载链接和校验值 |
+| [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | macOS 编程工作台与[官网](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 桌面端负责登录、项目、测试和更新。官网与下载页在 `website/` 中独立部署和回滚 |
 | [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 个人工作空间 | 查看上下文、搜索、笔记、待办和来源关系 |
 | [zmzai-agent](https://github.com/zmzai-cloud/zmzai-agent) | 云端会话、任务与工具编排 | 排查运行状态、审批、记忆、Quill 与自动化 |
 | [muzhi](https://github.com/zmzai-cloud/muzhi) | 知识产品、注册和会员运营 | 维护课程内容、订单与权益 |
@@ -35,8 +34,14 @@
 | [zmzai-theme](https://github.com/zmzai-cloud/zmzai-theme) | 视觉规范与组件 | 业务应用的实际引用版本和页面表现 |
 | [.github](https://github.com/zmzai-cloud/.github) | 组织简介与这套 Wiki | 首页、章节导航和仓库链接 |
 
-## 只有仓库说明的条目
+## 归档记录
 
-[zmzai-billing](https://github.com/zmzai-cloud/zmzai-billing) 描述计量和权益服务，[zmzai-status](https://github.com/zmzai-cloud/zmzai-status) 描述健康探测和状态展示。核对时两者的公开仓库均为空。这里仅记录公开范围，不能据此判断部署状态。当前可读的模型用量和费用实现见 [Relay](https://github.com/zmzai-cloud/relay)。
+| 原仓库 | 归档原因与维护入口 |
+| --- | --- |
+| [zmzai-code-site](https://github.com/zmzai-cloud/zmzai-code-site) | 保留迁移前的提交历史。官网改动请提交至 [zmzai-code/website](https://github.com/zmzai-cloud/zmzai-code/tree/main/website)，下载页和域名保持不变 |
+| [zmzai-billing](https://github.com/zmzai-cloud/zmzai-billing) | 归档时公开仓库为空。模型用量与费用逻辑见 [Relay](https://github.com/zmzai-cloud/relay) |
+| [zmzai-status](https://github.com/zmzai-cloud/zmzai-status) | 归档时公开仓库为空。排查服务可用性时请从对应服务入手 |
+
+GitHub 归档仅表示该仓库已设为只读，不能据此判断线上服务状态。
 
 [查看数据归属](Architecture.md) · [维护文档与提交问题](Contributing.md)

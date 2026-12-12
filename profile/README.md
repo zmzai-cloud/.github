@@ -19,13 +19,12 @@
 | 仓库 | 说明 | 角色 |
 |------|------|------|
 | [`zmzai-cloud`](https://github.com/zmzai-cloud/zmzai-cloud) | 产品矩阵主站与工作区入口 | 🏠 主站 |
-| [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | ZMZAI Code · 中文桌面编程工作台 | 🖥 工作台 |
+| [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | ZMZAI Code · 中文桌面编程工作台与[官网源码](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 🖥 工作台 |
 | [`zmzai-agent`](https://github.com/zmzai-cloud/zmzai-agent) | Agent 编排、审批与工具执行工作台 | 🤖 智能体 |
 | [`zmzai-arena`](https://github.com/zmzai-cloud/zmzai-arena) | AI 投研竞技场 — 仿真回测 · 排行榜 · 赛季对决 | 🏟 竞技场 |
 | [`muzhi`](https://github.com/zmzai-cloud/muzhi) | 牧之 · 自托管知识付费站与内容交付 | 📚 知识站 |
 | [`zmzai-data`](https://github.com/zmzai-cloud/zmzai-data) | 统一行情服务（A 股 + 加密日线 / 报价） | 📈 行情 |
 | [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | WorkOS · 对话、笔记、待办与全局搜索 | 💼 工作面 |
-| [`zmzai-code-site`](https://github.com/zmzai-cloud/zmzai-code-site) | ZMZAI Code 官网与下载页 | 🌐 官网 |
 
 ## 🧠 内核与协议
 
@@ -43,8 +42,6 @@
 | [`relay`](https://github.com/zmzai-cloud/relay) | 自托管 LLM API 中转站 — OpenAI 兼容 · 多渠道路由 · 按 token 计费 | 🔄 模型 |
 | [`zmzai-auth`](https://github.com/zmzai-cloud/zmzai-auth) | 产品线单点登录服务 | 🔐 鉴权 |
 | [`zmzai-sandbox`](https://github.com/zmzai-cloud/zmzai-sandbox) | 受限代码执行层与 Sandbox Runner | 📦 沙箱 |
-| [`zmzai-billing`](https://github.com/zmzai-cloud/zmzai-billing) | 计量与权益方向（暂无公开代码） | 💰 结算 |
-| [`zmzai-status`](https://github.com/zmzai-cloud/zmzai-status) | 服务状态展示方向（暂无公开代码） | 📡 状态 |
 
 ## 🏗 技术栈
 
