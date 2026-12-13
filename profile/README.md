@@ -10,7 +10,7 @@
 
 ---
 
-知末智云（zmzai.cloud）提供可自托管的 AI 应用与服务。你可以用 ZMZAI Code 维护本地项目，在 WorkOS 整理对话和待办，用牧之交付课程，或在 Arena 比较策略。
+知末智云（zmzai.cloud）提供可自托管的 AI 应用与服务。你可以用 ZMZAI Code 维护本地项目，在 WorkOS 执行任务、开展研究和整理笔记，用牧之交付课程，或在 Arena 比较策略。
 
 第一次来？从 [按任务选择产品](https://github.com/zmzai-cloud/.github/tree/main/wiki) 开始，或查看 [系统架构与数据归属](https://github.com/zmzai-cloud/.github/blob/main/wiki/Architecture.md) 和 [仓库索引](https://github.com/zmzai-cloud/.github/blob/main/wiki/Repositories.md)。
 
@@ -20,11 +20,10 @@
 |------|------|------|
 | [`zmzai-cloud`](https://github.com/zmzai-cloud/zmzai-cloud) | 产品矩阵主站与工作区入口 | 🏠 主站 |
 | [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | ZMZAI Code · 中文桌面编程工作台与[官网源码](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 🖥 工作台 |
-| [`zmzai-agent`](https://github.com/zmzai-cloud/zmzai-agent) | Agent 编排、审批与工具执行工作台 | 🤖 智能体 |
 | [`zmzai-arena`](https://github.com/zmzai-cloud/zmzai-arena) | AI 投研竞技场 — 仿真回测 · 排行榜 · 赛季对决 | 🏟 竞技场 |
 | [`muzhi`](https://github.com/zmzai-cloud/muzhi) | 牧之 · 自托管知识付费站与内容交付 | 📚 知识站 |
 | [`zmzai-data`](https://github.com/zmzai-cloud/zmzai-data) | 统一行情服务（A 股 + 加密日线 / 报价） | 📈 行情 |
-| [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | WorkOS · 对话、笔记、待办与全局搜索 | 💼 工作面 |
+| [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | WorkOS · 对话、研究、任务执行、笔记与自动化 | 💼 工作空间 |
 
 ## 🧠 内核与协议
 

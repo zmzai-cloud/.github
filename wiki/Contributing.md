@@ -23,7 +23,7 @@ ZMZAI 共享品牌身份，每个产品拥有独立的审美和交互设计。�
 | 快速切换两次关键词 | 较早的响应不能覆盖最近一次搜索 |
 | 三组都成功且没有匹配项 | 此时才显示空结果 |
 
-这个案例可对照[领域测试](https://github.com/zmzai-cloud/zmzai-workos/blob/main/lib/domain/search.test.ts)、[接口测试](https://github.com/zmzai-cloud/zmzai-workos/blob/main/app/api/search/route.test.ts)和[对应提交](https://github.com/zmzai-cloud/zmzai-workos/commit/eb45255dd2ae52ab1d3e3c96acb4ce26782103c0)。从输入和输出描述问题，能让读者独立重现它。
+这个案例可对照[领域测试](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/web/lib/domain/search.test.ts)、[接口测试](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/web/app/api/search/route.test.ts)和[对应提交](https://github.com/zmzai-cloud/zmzai-workos/commit/eb45255dd2ae52ab1d3e3c96acb4ce26782103c0)。从输入和输出描述问题，能让读者独立重现它。
 
 ## 提交问题时附上
 

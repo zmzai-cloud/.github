@@ -40,4 +40,4 @@ flowchart LR
 
 Code 在本机工作区运行的测试，与这里的云端执行具有不同的文件和依赖环境。要复现实验，请同时记录执行位置、代码版本、依赖和实际命令。
 
-[执行接口](https://github.com/zmzai-cloud/zmzai-sandbox/blob/main/app/api/v1/runs/route.ts) · [运行环境实现](https://github.com/zmzai-cloud/zmzai-sandbox/blob/main/lib/opensandbox-provider.ts) · [云端调用方](https://github.com/zmzai-cloud/zmzai-agent/blob/main/lib/sandbox-execution.ts)
+[执行接口](https://github.com/zmzai-cloud/zmzai-sandbox/blob/main/app/api/v1/runs/route.ts) · [运行环境实现](https://github.com/zmzai-cloud/zmzai-sandbox/blob/main/lib/opensandbox-provider.ts) · [云端调用方](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/lib/sandbox-execution.ts)

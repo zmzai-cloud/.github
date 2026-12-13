@@ -2,7 +2,7 @@
 
 # 改一处功能，应该从哪个仓库开始？
 
-截至 2026-12-12，组织的 18 个公开仓库中，**15 个在维护范围内，3 个已归档**。下表按职责列出维护入口。历史仓库见[归档记录](Repositories.md#归档记录)。
+WorkOS 已合并原 Agent 的代码和主线历史。下表按职责列出维护入口。历史仓库见[归档记录](Repositories.md#归档记录)。
 
 ## 产品和入口
 
@@ -10,8 +10,7 @@
 | --- | --- | --- |
 | [zmzai-cloud](https://github.com/zmzai-cloud/zmzai-cloud) | 品牌主站与产品导航 | 修改产品入口和工作区链接 |
 | [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | macOS 编程工作台与[官网](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 桌面端负责登录、项目、测试和更新。官网与下载页在 `website/` 中独立部署和回滚 |
-| [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 个人工作空间 | 查看上下文、搜索、笔记、待办和来源关系 |
-| [zmzai-agent](https://github.com/zmzai-cloud/zmzai-agent) | 云端会话、任务与工具编排 | 排查运行状态、审批、记忆、Quill 与自动化 |
+| [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 个人 AI 工作空间和任务执行服务 | 界面、笔记、待办和搜索见 [apps/web](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/web)，会话、审批和自动化见 [apps/agent](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent) |
 | [muzhi](https://github.com/zmzai-cloud/muzhi) | 知识产品、注册和会员运营 | 维护课程内容、订单与权益 |
 | [zmzai-arena](https://github.com/zmzai-cloud/zmzai-arena) | 投研策略实验 | 维护仿真、回测和排行 |
 
@@ -33,6 +32,10 @@
 | [zmzai-contracts](https://github.com/zmzai-cloud/zmzai-contracts) | 计量、追踪事件与字段约定 | 事件发送方和接收方能否处理同一份数据 |
 | [zmzai-theme](https://github.com/zmzai-cloud/zmzai-theme) | 视觉规范与组件 | 业务应用的实际引用版本和页面表现 |
 | [.github](https://github.com/zmzai-cloud/.github) | 组织简介与这套 Wiki | 首页、章节导航和仓库链接 |
+
+## 合并记录
+
+[原 Agent 仓库](https://github.com/zmzai-cloud/zmzai-agent) 的主线历史已合并到 [WorkOS](https://github.com/zmzai-cloud/zmzai-workos)。新增功能与修复统一提交到 WorkOS。两条未合并的引擎提案单独保留在 [架构设计](https://github.com/zmzai-cloud/zmzai-workos/tree/docs/dsh-single-runtime) 和 [执行引擎](https://github.com/zmzai-cloud/zmzai-workos/tree/feat/workos-dsh) 分支，均未随此次整合上线。
 
 ## 归档记录
 
