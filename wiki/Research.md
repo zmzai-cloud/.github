@@ -13,7 +13,7 @@ flowchart LR
   E --> F["决策、成交与风险指标"]
 ```
 
-[Arena](https://github.com/zmzai-cloud/zmzai-arena)负责策略实验、回测、排行和明细展示。[Data](https://github.com/zmzai-cloud/zmzai-data)统一提供 A 股与加密资产的日线和报价。使用历史行情进行回测仍然是模拟交易。
+[Arena](https://github.com/Ulanxx/zmzai-arena)负责策略实验、回测、排行和明细展示。[Data](https://github.com/Ulanxx/zmzai-data)统一提供 A 股与加密资产的日线和报价。使用历史行情进行回测仍然是模拟交易。
 
 ## 比较两次运行之前
 
@@ -29,8 +29,8 @@ flowchart LR
 ## 排查一次结果变化
 
 1. 用同一输入重放，找到第一条出现差异的日期。
-2. 若行情不同，先查 [Data 客户端](https://github.com/zmzai-cloud/zmzai-arena/blob/main/src/lib/data-client.ts)和快照。仿真行情则检查随机种子。
-3. 行情相同时，对照策略决策和[撮合引擎](https://github.com/zmzai-cloud/zmzai-arena/blob/main/src/sim/engine.ts)的成交记录。
-4. 成交相同但展示不同，再查[结果组装](https://github.com/zmzai-cloud/zmzai-arena/blob/main/src/lib/backtest-assemble.ts)和[排行榜](https://github.com/zmzai-cloud/zmzai-arena/blob/main/src/components/Leaderboard.tsx)。
+2. 若行情不同，先查 [Data 客户端](https://github.com/Ulanxx/zmzai-arena/blob/main/src/lib/data-client.ts)和快照。仿真行情则检查随机种子。
+3. 行情相同时，对照策略决策和[撮合引擎](https://github.com/Ulanxx/zmzai-arena/blob/main/src/sim/engine.ts)的成交记录。
+4. 成交相同但展示不同，再查[结果组装](https://github.com/Ulanxx/zmzai-arena/blob/main/src/lib/backtest-assemble.ts)和[排行榜](https://github.com/Ulanxx/zmzai-arena/blob/main/src/components/Leaderboard.tsx)。
 
 [全部仓库](Repositories.md) · [如何提交可复现的问题](Contributing.md)

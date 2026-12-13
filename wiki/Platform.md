@@ -4,8 +4,8 @@
 
 ```mermaid
 flowchart LR
-  U["用户"] -->|注册与内容| M["Muzhi"]
-  U -->|登录| A["Auth"]
+  U["用户"] -->|访问课程| M["Muzhi · Ulanxx"]
+  U -->|注册与登录| A["Auth"]
   A --> D["共享账号模型"]
   M --> P["课程与会员权益"]
   A -->|回到来源应用| W["已登录的应用"]
@@ -19,9 +19,9 @@ flowchart LR
 
 ## 内容与会员
 
-[Muzhi 牧之](https://github.com/zmzai-cloud/muzhi)负责知识内容、课程、会员、订单及访问权益。以一门包含免费试读与会员章节的课程为例，发布后依次用访客、普通账号和已获授权的账号访问同一章节，检查可见范围，再核对已获授权用户能否正常打开交付内容。
+[Muzhi 牧之](https://github.com/Ulanxx/muzhi)负责知识内容、课程、会员、订单及访问权益。以一门包含免费试读与会员章节的课程为例，发布后依次用访客、普通账号和已获授权的账号访问同一章节，检查可见范围，再核对已获授权用户能否正常打开交付内容。
 
-[Auth](https://github.com/zmzai-cloud/zmzai-auth)负责登录、退出和返回来源站点。注册入口由 Muzhi 承接。[DB](https://github.com/zmzai-cloud/zmzai-db)提供用户、账号、会话等共享数据模型。登录成功后，课程访问仍取决于对应权益，模型调用仍取决于模型权限与可用额度。
+[Auth](https://github.com/zmzai-cloud/zmzai-auth)负责注册、登录、退出和返回来源站点。[DB](https://github.com/zmzai-cloud/zmzai-db)提供用户、账号、会话等共享数据模型。登录成功后，课程访问仍取决于对应权益，模型调用仍取决于模型权限与可用额度。
 
 ## 模型和费用
 

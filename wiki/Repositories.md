@@ -11,8 +11,6 @@ WorkOS 已合并原 Agent 的代码和主线历史。下表按职责列出维护
 | [zmzai-cloud](https://github.com/zmzai-cloud/zmzai-cloud) | 品牌主站与产品导航 | 修改产品入口和工作区链接 |
 | [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | macOS 编程工作台与[官网](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 桌面端负责登录、项目、测试和更新。官网与下载页在 `website/` 中独立部署和回滚 |
 | [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 个人 AI 工作空间和任务执行服务 | 界面、笔记、待办和搜索见 [apps/web](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/web)，会话、审批和自动化见 [apps/agent](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent) |
-| [muzhi](https://github.com/zmzai-cloud/muzhi) | 知识产品、注册和会员运营 | 维护课程内容、订单与权益 |
-| [zmzai-arena](https://github.com/zmzai-cloud/zmzai-arena) | 投研策略实验 | 维护仿真、回测和排行 |
 
 ## 平台服务
 
@@ -21,7 +19,10 @@ WorkOS 已合并原 Agent 的代码和主线历史。下表按职责列出维护
 | [zmzai-auth](https://github.com/zmzai-cloud/zmzai-auth) | 统一登录与会话处理 | 修复登录回跳、退出和跨站身份 |
 | [relay](https://github.com/zmzai-cloud/relay) | 模型网关、路由和计费 | 管理模型访问、调用用量与渠道 |
 | [zmzai-sandbox](https://github.com/zmzai-cloud/zmzai-sandbox) | 受限代码执行 | 维护隔离环境、执行输出和运行状态 |
-| [zmzai-data](https://github.com/zmzai-cloud/zmzai-data) | 行情数据服务 | 处理日线、报价、缓存和数据源差异 |
+
+## Ulanxx 生态
+
+Arena、Data 和 Muzhi 的仓库已迁至 Ulanxx。项目入口见 [Ulanxx 生态](https://github.com/Ulanxx#ulanxx-生态)。
 
 ## 共享组件与组织文档
 

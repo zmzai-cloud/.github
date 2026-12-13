@@ -1,10 +1,18 @@
 # ZMZAI 生态 Wiki
 
-![从 Code 到本地工作区和 Relay，从 WorkOS 经 Agent 到模型与沙箱，从行情数据到 Arena 回测](assets/ecosystem.png)
+```mermaid
+flowchart LR
+  C["ZMZAI Code"] -->|修改和测试| F["本地项目"]
+  C -->|请求模型| R["Relay"]
+  W["WorkOS"] --> A["任务执行服务"]
+  A -->|请求模型| R
+  A -->|隔离执行| S["Sandbox"]
+  A -->|保存与召回| M["Memory"]
+```
 
-知末智云把写代码、整理个人工作、交付知识内容和研究策略放在不同的应用里。选择入口时，先想清楚**任务要改什么，结果应该保存在哪里**。本地项目交给 Code，个人笔记交给 WorkOS，策略实验放在 Arena。
+用 ZMZAI Code 修改本地项目，用 WorkOS 研究问题、执行任务和整理笔记。开发自己的应用时，可以通过 Relay 接入模型，在 Sandbox 中运行代码。
 
-[知末智云官网](https://zmzai.cloud) · [全部仓库与职责](Repositories.md) · [架构提案与验收条件](Proposals.md) · [参与维护](Contributing.md)
+[Ulanxx 生态](https://github.com/Ulanxx#ulanxx-生态) · [知末智云官网](https://zmzai.cloud) · [全部仓库与职责](Repositories.md) · [架构提案与验收条件](Proposals.md) · [参与维护](Contributing.md)
 
 ## 从手头的任务开始
 
@@ -13,8 +21,6 @@
 | 修一个本地项目里的问题 | [ZMZAI Code](Code.md) | 检查文件差异，独立复跑与修改相关的测试 |
 | 把会议纪要变成笔记和待办 | [WorkOS 任务与成果](WorkOS.md) | 从对话打开成果，刷新后仍能找到同一条记录 |
 | 接入模型、查用量或隔离执行代码 | [平台服务](Platform.md) | 分别核对模型权限、调用记录和执行结果 |
-| 发布一门课、管理内容访问权 | [Muzhi 与账号](Platform.md#内容与会员) | 用不同权益的账号验证同一章节 |
-| 比较两种策略的表现 | [Arena 与 Data](Research.md) | 固定行情和交易条件后复跑，检查成交记录 |
 | 接手一个跨仓库需求 | [系统架构与数据归属](Architecture.md) | 找到持有原始记录的服务及消费方，再选测试范围 |
 
 ## 三个容易混淆的地方
