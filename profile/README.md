@@ -31,7 +31,7 @@
 | 仓库 | 说明 |
 |------|------|
 | [`zmzai-framework`](https://github.com/zmzai-cloud/zmzai-framework) | [@zmzai/agent-framework](https://www.npmjs.com/package/@zmzai/agent-framework) `v0.19.9` — sessions / permissions / tools / events / subagents |
-| [`zmzai-theme`](https://github.com/zmzai-cloud/zmzai-theme) | [@zmzai/theme](https://www.npmjs.com/package/@zmzai/theme) `v0.9.16` — 全品牌设计系统 · 53 组件 |
+| [`zmzai-theme`](https://github.com/zmzai-cloud/zmzai-theme) | [@zmzai/theme](https://www.npmjs.com/package/@zmzai/theme) `v0.9.16` — 可按需使用的品牌资源和组件 |
 | [`zmzai-db`](https://github.com/zmzai-cloud/zmzai-db) | 产品线共享的 Mongoose 数据模型包 |
 | [`zmzai-contracts`](https://github.com/zmzai-cloud/zmzai-contracts) | 生态共享事件契约（usage.recorded / span.closed） |
 
@@ -48,7 +48,7 @@
 - **语言**：TypeScript（全栈）
 - **前端**：Next.js · Radix UI · Tailwind v4 · framer-motion
 - **字体**：MiSans
-- **设计语言**：纯白 + 墨黑 + 洋红点睛
+- **设计原则**　ZMZAI 共享品牌身份，每个产品拥有独立的审美和交互设计。设计质量优先于组件复用率。
 - **部署**：GitHub Actions 构建 + 产物直传 + 服务器秒切
 
 ## 📮 联系
