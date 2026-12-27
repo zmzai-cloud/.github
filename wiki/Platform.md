@@ -23,6 +23,8 @@ flowchart LR
 
 [Auth](https://github.com/zmzai-cloud/zmzai-auth)负责注册、登录、退出和返回来源站点。[DB](https://github.com/zmzai-cloud/zmzai-db)提供用户、账号、会话等共享数据模型。登录成功后，课程访问仍取决于对应权益，模型调用仍取决于模型权限与可用额度。
 
+上述共享账号模型用于已接入的生态应用。出海产品按[独立架构原则](overseas/Product-Independence.md)决定是否接入 ZMZAI 登录，无须共享用户表、会话库或父域 Cookie。
+
 ## 模型和费用
 
 [Relay](https://github.com/zmzai-cloud/relay)提供兼容 OpenAI 的入口、模型目录、多渠道路由和用量结算。客户端按调用者权限获取可用模型。模型渠道故障与用户额度不足需要分开排查。

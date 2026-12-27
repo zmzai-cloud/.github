@@ -19,6 +19,12 @@ flowchart LR
 
 **[2027 年度路线图与逐月行动](2027.md)** · [一月起步清单](2027.md#january) · [本月复盘](Reviews.md#monthly)
 
+## 所有出海产品的长期约定
+
+[产品独立架构原则](Product-Independence.md)适用于本年度和后续新项目。共享品牌与工具，按需接入 ZMZAI 服务。每款产品应能独立运行、迁移、移交和停用。
+
+[三款产品的账号边界](Product-Independence.md#products) · [立项与发布检查](Product-Independence.md#checks) · [新项目记录模板](Product-Independence.md#record)
+
 ## 现在最值得做的一件事
 
 找一位替海外商店更新商品目录的开发者，问他上次因为什么问题停下来等店主回复。拿一条经许可、已脱敏的消息，做一张只需要客户决定一件事的确认单。记录是否少追问了一轮，以及开发者下次会不会主动再用。
