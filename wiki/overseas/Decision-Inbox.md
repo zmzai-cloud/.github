@@ -37,7 +37,7 @@ flowchart LR
 >
 > The supplier hasn’t said whether these products were discontinued. How should we handle them this month?
 >
-> - **Keep all 23 listed.** Only update prices for the 128 matching products.
+> - **Keep the current settings for all 23.** Only update prices for the 128 matching products.
 > - **Mark them as unavailable.** Keep their pages visible, but stop accepting orders for them.
 > - **Let me check each item first.** Pause this update until I’ve reviewed the list.
 >
@@ -53,6 +53,12 @@ flowchart LR
 | 重复提交、撤回或过期 | 一个版本只接受一次选择，撤回后停用原草稿，过期链接不能再作答 | 产生第二份相互冲突的有效决定 |
 
 同一家店下月又少了商品，可以参考本月记录，但这次确认只适用于 v3。需要长期规则时，应另行明确适用范围和失效条件。
+
+## 预演和正式确认之间的边界
+
+客户先在[预演](Rehearse.md)里尝试保留一盏灯，只暂停另外 22 件。若客户希望据此执行，开发者应当核对例外、生成包含明确 SKU 的新版本，再请客户确认。旧版同意、预演链接、自由文本均不能直接启动执行。两个原型目前独立运行。
+
+**下一项验收**　当前 A、B 两个分支能生成同名但内容不同的候选 CSV。计划在文件名与交付摘要中同时标注版本和选项，生成后逐项比对确认范围。发现错版就停止交付。
 
 ## 原型验证到哪里
 
@@ -85,7 +91,7 @@ flowchart LR
 
 > When did you last have to stop work because only your client could answer a question? I’m testing a short decision page for developers working across time zones. If you have a redacted example, I can prepare one for you. You decide whether to send it. I’d like to know if it saves a round of follow-up.
 
-**继续开发的试验门槛**。5 位开发者中，至少 3 位用于真实沟通，至少 2 位主动用于第二个问题，至少 1 位实际支付 $19 试用一个月。人数不足或尚无第二次机会，先延长观察。有人复用却无人付费，可以调整一次报价或服务范围再试。仍无人付费，或多次有机会却无人复用，就保留为一页纸模板。
+**继续开发的试验门槛**。5 位开发者中，至少 3 位用于真实沟通，至少 2 位主动用于第二个问题，至少 1 位实际支付 $19 试用一个月。人数不足或尚无第二次机会，先延长观察。有人复用却无人付费，可以调整一次报价或服务范围再试。仍无人付费，或多次有机会却无人复用，就保留一份免费确认单模板，交互演示由[预演](Rehearse.md)维护。
 
 **通过后再投入**。先看是否真的有人续费，再评估工作室 $49/月、只读 Agent 接口和订阅收款。按每月 3 小时人工支持预算，10 位付费用户平均每人 18 分钟，50 位平均只剩 3.6 分钟。若每单都离不开人工改写，按服务收费更可持续。
 
