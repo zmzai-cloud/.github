@@ -14,7 +14,7 @@ flowchart LR
 <a name="zheye"></a>
 ## 折页 · 从结论回到出处
 
-[英文体验](https://zheye.zmzai.cloud/en/) · [开源仓库](https://github.com/zmzai-cloud/zheye)
+[英文体验](https://zheye.zmzai.cloud/en/) · [开源仓库](https://github.com/zmzai-cloud/zheye) · [v0.5.0 功能提案 · 原文变了，报告怎么跟上？](Zheye-v0.5.0.md)
 
 **账号边界**　笔记留在本地，自选模型与本地模型支持免登录。使用 ZMZAI 云端模型或主动同步时再登录。按[独立架构原则](Product-Independence.md#products)复查退出后的本地使用路径。
 
