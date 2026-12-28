@@ -8,9 +8,11 @@ WorkOS 已合并原 Agent 的代码和主线历史。下表按职责列出维护
 
 | 仓库 | 主要职责 | 典型改动 |
 | --- | --- | --- |
-| [zmzai-cloud](https://github.com/zmzai-cloud/zmzai-cloud) | 品牌主站与产品导航 | 修改产品入口和工作区链接 |
-| [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | macOS 编程工作台与[官网](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 桌面端负责登录、项目、测试和更新。官网与下载页在 `website/` 中独立部署和回滚 |
-| [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 个人 AI 工作空间和任务执行服务 | 界面、笔记、待办和搜索见 [apps/web](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/web)，会话、审批和自动化见 [apps/agent](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent) |
+| [zmzai-cloud](https://github.com/zmzai-cloud/zmzai-cloud) | 品牌主站、双语产品目录与工作区入口 | 修改产品入口、国际化文案和工作区链接 |
+| [zheye](https://github.com/zmzai-cloud/zheye) | 折页 Zheye · 本地优先开源知识库 | 本地 Markdown 笔记、双向链接、原文引用核对和桌面打包 |
+| [zmzai-code](https://github.com/zmzai-cloud/zmzai-code) | 桌面编程工作台与[官网](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 桌面端负责登录、项目、测试和更新。官网与下载页在 `website/` 中独立部署和回滚 |
+| [memory](https://github.com/zmzai-cloud/memory) | Agent 长期记忆工作台 | 有出处、可限范围的跨会话记忆管理与检索 |
+| [zmzai-workos](https://github.com/zmzai-cloud/zmzai-workos) | 旧版个人 AI 工作空间（已撤出主站首页） | 仅保留历史维护与会话回放 |
 
 ## 平台服务
 
@@ -22,7 +24,7 @@ WorkOS 已合并原 Agent 的代码和主线历史。下表按职责列出维护
 
 ## Ulanxx 生态
 
-Arena、Data 和 Muzhi 的仓库已迁至 Ulanxx。项目入口见 [Ulanxx 生态](https://github.com/Ulanxx#ulanxx-生态)。
+Arena、Data 和 Muzhi 的仓库已迁至 Ulanxx。项目入口见 [Ulanxx 主页](https://github.com/Ulanxx)。
 
 ## 共享组件与组织文档
 

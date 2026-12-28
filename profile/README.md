@@ -1,56 +1,56 @@
 <div align="center">
 
-# 知末智云
+# ZMZAI · 知末智云
 
-**自托管 AI 产品系统 — 内核 · 平台 · 产品**
+**Local-first, open-source AI tools — 本地优先的开源 AI 工具**
 
-[生态 Wiki](https://github.com/zmzai-cloud/.github/tree/main/wiki) · [官网](https://zmzai.cloud) · [ZMZAI Code](https://lectern.zmzai.cloud) · [WorkOS](https://workos.zmzai.cloud) · [Ulanxx 生态](https://github.com/Ulanxx#ulanxx-生态)
+[Website · 官网](https://zmzai.cloud) · [Zheye · 折页](https://zheye.zmzai.cloud) · [ZMZAI Code](https://code.zmzai.cloud) · [Memory](https://memory.zmzai.cloud) · [Wiki](https://github.com/zmzai-cloud/.github/tree/main/wiki) · [Ulanxx](https://github.com/Ulanxx)
 
 </div>
 
 ---
 
-知末智云（zmzai.cloud）提供可自托管的 AI 应用与服务。你可以用 ZMZAI Code 维护本地项目，在 WorkOS 执行任务、开展研究和整理笔记，通过 Relay 接入模型，在 Sandbox 中运行代码。
+ZMZAI builds **local-first, open-source AI tools** where your data stays on your machine and every AI answer can be traced back to its source.
 
-第一次来？从 [按任务选择产品](https://github.com/zmzai-cloud/.github/tree/main/wiki) 开始，或查看 [系统架构与数据归属](https://github.com/zmzai-cloud/.github/blob/main/wiki/Architecture.md) 和 [仓库索引](https://github.com/zmzai-cloud/.github/blob/main/wiki/Repositories.md)。
+知末智云（zmzai.cloud）专注做**本地优先的开源 AI 工具**：数据留在你自己的电脑，每条 AI 结论都有出处可核对。
 
-## 🧩 产品
+## 🧩 Core Products · 核心开源产品
 
-| 仓库 | 说明 | 角色 |
-|------|------|------|
-| [`zmzai-cloud`](https://github.com/zmzai-cloud/zmzai-cloud) | 产品矩阵主站与工作区入口 | 🏠 主站 |
-| [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | ZMZAI Code · 中文桌面编程工作台与[官网源码](https://github.com/zmzai-cloud/zmzai-code/tree/main/website) | 🖥 工作台 |
-| [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) | WorkOS · 对话、研究、任务执行、笔记与自动化 | 💼 工作空间 |
+| Repository · 仓库 | What it does · 说明 | Links · 入口 |
+| --- | --- | --- |
+| [`zheye`](https://github.com/zmzai-cloud/zheye) | **折页 Zheye** · Local-first Markdown knowledge base with source-checked AI answers（纯本地 Markdown 知识库，每条回答可跳回原文核对） | [官网](https://zheye.zmzai.cloud) · [EN](https://zheye.zmzai.cloud/en/) · [Releases](https://github.com/zmzai-cloud/zheye/releases) |
+| [`zmzai-code`](https://github.com/zmzai-cloud/zmzai-code) | **ZMZAI Code** · Desktop AI coding workbench with visual diff review & test verification（桌面编程工作台：本地改代码、审 Diff、跑测试） | [官网](https://code.zmzai.cloud) · [Releases](https://github.com/zmzai-cloud/zmzai-code/releases) |
+| [`memory`](https://github.com/zmzai-cloud/memory) | **Memory** · Self-hosted, source-backed scoped memory workspace for AI agents（有出处、可限范围的 Agent 长期记忆工作台） | [官网](https://memory.zmzai.cloud) · [EN](https://memory.zmzai.cloud/en) |
+| [`zmzai-cloud`](https://github.com/zmzai-cloud/zmzai-cloud) | **ZMZAI Hub** · Brand homepage, bilingual directory & workspace entry（品牌主站、双语产品目录与工作区入口） | [zmzai.cloud](https://zmzai.cloud) |
 
-## 🧠 内核与协议
+## 🛠 Platform & Infrastructure · 平台设施
 
-| 仓库 | 说明 |
-|------|------|
-| [`zmzai-framework`](https://github.com/zmzai-cloud/zmzai-framework) | [@zmzai/agent-framework](https://www.npmjs.com/package/@zmzai/agent-framework) `v0.19.9` — sessions / permissions / tools / events / subagents |
-| [`zmzai-theme`](https://github.com/zmzai-cloud/zmzai-theme) | [@zmzai/theme](https://www.npmjs.com/package/@zmzai/theme) `v0.9.16` — 可按需使用的品牌资源和组件 |
-| [`zmzai-db`](https://github.com/zmzai-cloud/zmzai-db) | 产品线共享的 Mongoose 数据模型包 |
-| [`zmzai-contracts`](https://github.com/zmzai-cloud/zmzai-contracts) | 生态共享事件契约（usage.recorded / span.closed） |
+| Repository · 仓库 | Role · 职责 |
+| --- | --- |
+| [`relay`](https://github.com/zmzai-cloud/relay) | OpenAI-compatible LLM API gateway with multi-channel routing & token billing（自托管多模型 API 网关） |
+| [`zmzai-auth`](https://github.com/zmzai-cloud/zmzai-auth) | Unified single sign-on & cross-subdomain session service（单点登录服务） |
+| [`zmzai-sandbox`](https://github.com/zmzai-cloud/zmzai-sandbox) | Isolated container code execution & sandbox runner（受限代码执行层） |
 
-## 🛠 平台设施
+## 🧠 Core Packages · 内核与协议
 
-| 仓库 | 说明 | 角色 |
-|------|------|------|
-| [`relay`](https://github.com/zmzai-cloud/relay) | 自托管 LLM API 中转站 — OpenAI 兼容 · 多渠道路由 · 按 token 计费 | 🔄 模型 |
-| [`zmzai-auth`](https://github.com/zmzai-cloud/zmzai-auth) | 产品线单点登录服务 | 🔐 鉴权 |
-| [`zmzai-sandbox`](https://github.com/zmzai-cloud/zmzai-sandbox) | 受限代码执行层与 Sandbox Runner | 📦 沙箱 |
+| Repository · 仓库 | Description · 说明 |
+| --- | --- |
+| [`zmzai-framework`](https://github.com/zmzai-cloud/zmzai-framework) | `@zmzai/agent-framework` — sessions / permissions / tools / events / subagents |
+| [`zmzai-packages`](https://github.com/zmzai-cloud/zmzai-packages) | Shared packages monorepo (`db` / `contracts` / `theme`) |
 
-## 🏗 技术栈
+> Note: Legacy workspace [`zmzai-workos`](https://github.com/zmzai-cloud/zmzai-workos) is no longer featured on the main site. See [Wiki](https://github.com/zmzai-cloud/.github/tree/main/wiki) for architecture and archive notes.
 
-- **语言**：TypeScript（全栈）
-- **前端**：Next.js · Radix UI · Tailwind v4 · framer-motion
-- **字体**：MiSans
-- **设计原则**　ZMZAI 共享品牌身份，每个产品拥有独立的审美和交互设计。设计质量优先于组件复用率。
-- **部署**：GitHub Actions 构建 + 产物直传 + 服务器秒切
+## 🏗 Tech Stack · 技术栈
 
-## 📮 联系
+- **Languages**: TypeScript · Rust (Tauri)
+- **Web**: Next.js · Tailwind v4 · Radix UI
+- **i18n**: Shared `zmzai_lang` cookie across `*.zmzai.cloud` + `Accept-Language` fallback
+- **Design**: Shared ZMZAI brand identity with product-specific UX tailored to each task
+
+## 📮 Contact · 联系
 
 - 📧 mifindxuan@gmail.com
-- 🌐 [zmzai.cloud](https://zmzai.cloud)
+- 🌐 [zmzai.cloud](https://zmzai.cloud) · [blog.zmzai.cloud](https://blog.zmzai.cloud)
 
 <div align="center">
 
