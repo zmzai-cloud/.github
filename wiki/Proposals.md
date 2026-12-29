@@ -2,7 +2,7 @@
 
 # 云端 Agent 单引擎提案
 
-> **评审中 · 2026-12-12**　[Agent PR #3](https://github.com/zmzai-cloud/zmzai-agent/pull/3) 只包含设计规格和架构图。此页记录评审范围，当前实现请看[系统架构](Architecture.md)。
+> **历史提案 · 2026-12-12**　[原 Agent PR #3](https://github.com/zmzai-cloud/zmzai-agent/pull/3) 只包含设计规格和架构图。此页保留当时的评审范围，两条提案分支未随 [WorkOS 合并](Repositories.md#合并记录)上线。旧版维护见[系统架构](Architecture.md)。
 
 [WorkOS 设计分支](https://github.com/zmzai-cloud/zmzai-workos/tree/docs/dsh-single-runtime) · [WorkOS 执行引擎分支](https://github.com/zmzai-cloud/zmzai-workos/tree/feat/workos-dsh)
 
@@ -10,7 +10,7 @@
 
 ## 要决定什么
 
-云端 Agent 当前承担两类工作。一类是管理会话、历史、任务状态、工具权限和业务成果，另一类是驱动模型与工具反复执行。提案希望把第二类工作交给统一的执行引擎，让业务记录由产品持有。桌面和云端各自在自己的环境中运行，分别管理文件权限和会话。
+提案提出时，云端 Agent 承担两类工作。一类是管理会话、历史、任务状态、工具权限和业务成果，另一类是驱动模型与工具反复执行。提案希望把第二类工作交给统一的执行引擎，让业务记录由产品持有。桌面和云端各自在自己的环境中运行，分别管理文件权限和会话。
 
 影响范围包括 WorkOS、[任务会话](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/app/api/quill/sessions/route.ts)、[任务 API](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/app/api/v1/tasks/route.ts)、[自动化](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/lib/automation-execution.ts)和[并行研究](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/lib/wide-research.ts)。只验证一个聊天窗口不足以说明其他入口已经可以切换。
 

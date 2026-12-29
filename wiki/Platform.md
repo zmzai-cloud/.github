@@ -21,9 +21,19 @@ flowchart LR
 
 [Muzhi 牧之](https://github.com/Ulanxx/muzhi)负责知识内容、课程、会员、订单及访问权益。以一门包含免费试读与会员章节的课程为例，发布后依次用访客、普通账号和已获授权的账号访问同一章节，检查可见范围，再核对已获授权用户能否正常打开交付内容。
 
-[Auth](https://github.com/zmzai-cloud/zmzai-auth)负责注册、登录、退出和返回来源站点。[DB](https://github.com/zmzai-cloud/zmzai-db)提供用户、账号、会话等共享数据模型。登录成功后，课程访问仍取决于对应权益，模型调用仍取决于模型权限与可用额度。
+[Auth](https://github.com/zmzai-cloud/zmzai-auth)负责注册、登录、退出和返回来源站点。[zmzai-packages 中的 DB 包](https://github.com/zmzai-cloud/zmzai-packages/tree/main/packages/db)提供用户、账号、会话等共享数据模型。登录成功后，课程访问仍取决于对应权益，模型调用仍取决于模型权限与可用额度。
 
-上述共享账号模型用于已接入的生态应用。出海产品按[独立架构原则](overseas/Product-Independence.md)决定是否接入 ZMZAI 登录，无须共享用户表、会话库或父域 Cookie。
+上述共享账号模型用于已接入的生态应用。出海产品按[独立架构原则](overseas/Product-Independence.md)决定是否接入 ZMZAI 登录，自行管理会话与权限，不直接读写全局用户表或共享会话表，也不依赖父域 Cookie。
+
+<a name="memory"></a>
+## Memory 自托管与托管服务
+
+| 使用方式 | 谁管理数据和访问 | 排查入口 |
+| --- | --- | --- |
+| [开源自托管](https://github.com/zmzai-cloud/memory) | 部署者管理自己的实例、访问权限、存储和备份 | 按该实例的配置核对服务地址、访问身份和检索范围 |
+| [ZMZAI 托管服务](https://memory.zmzai.cloud) | ZMZAI 运行服务。读写个人记忆时登录，按授权范围访问托管端的数据 | 核对登录账号、目标工作区和记忆来源 |
+
+同一客户端连接不同实例时，先确认数据写到了哪里。自托管实例里的记录不会因登录托管服务自动迁移。以[折页](overseas/Products.md#zheye)为例，本地读写与引用核对无需登录，使用 ZMZAI 云端模型或主动同步时再登录。记忆同步不能替代原文备份。
 
 ## 模型和费用
 

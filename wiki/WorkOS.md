@@ -1,6 +1,8 @@
-[生态首页](README.md) / WorkOS 任务与成果
+[生态首页](README.md) / 旧版 WorkOS 历史维护
 
-# 一次对话如何留下可继续使用的成果
+# 旧版 WorkOS 的任务与会话回放
+
+> WorkOS 已撤出主站，仅作历史维护。以下记录旧版流程，供排查既有会话和复现问题。原 Agent 已并入同一仓库，详见[合并记录](Repositories.md#合并记录)。
 
 ```mermaid
 sequenceDiagram
@@ -24,15 +26,13 @@ sequenceDiagram
   W-->>U: 显示成果或需要处理的问题
 ```
 
-[工作台](https://workos.zmzai.cloud) · [WorkOS 前端](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/web) · [执行服务](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent)
+[WorkOS 前端](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/web) · [执行服务](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent)
 
 ## 一个入口，三种工作方式
 
-从[今日](https://workos.zmzai.cloud/dashboard)或[对话](https://workos.zmzai.cloud/conversations)开始。选「对话」整理笔记和待办，选「执行」处理附件与多步任务，选「研究」比较资料和核对来源。已有对话可以打开任务视图，再回到笔记视图。
+旧版从「今日」或「对话」进入。选「对话」整理笔记和待办，选「执行」处理附件与多步任务，选「研究」比较资料和核对来源。已有对话可以打开任务视图，再回到笔记视图。
 
-[任务](https://workos.zmzai.cloud/tasks) · [研究](https://workos.zmzai.cloud/tasks/research) · [项目](https://workos.zmzai.cloud/projects) · [成果](https://workos.zmzai.cloud/artifacts) · [自动化](https://workos.zmzai.cloud/automations)
-
-原 Agent 网站中的任务、项目和分享链接保留对应标识并跳转至 WorkOS。已有 API 客户端继续使用原地址。前端和执行服务在同一仓库维护，分别部署。
+合并时，原 Agent 网站的任务、项目和分享链接保留标识并跳转至 WorkOS，已有 API 客户端沿用原地址。前端和执行服务分别部署。排查历史链接时，先核对目标版本和对应标识。
 
 ## 从一次会议开始
 

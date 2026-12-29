@@ -6,7 +6,7 @@
 flowchart LR
   C["ZMZAI Code"] -->|读写与测试| F["用户选定的项目"]
   C -->|模型请求| R["Relay"]
-  W["WorkOS"] -->|新建或续聊| A["WorkOS 执行服务"]
+  W["WorkOS · 旧版"] -->|新建或续聊| A["WorkOS 执行服务"]
   A -->|请求模型| R
   A -->|按需执行| S["Sandbox"]
   A -->|工具请求| T["WorkOS 业务接口"]
@@ -16,7 +16,7 @@ flowchart LR
   A -. 可选召回与保存 .-> M["工作区记忆"]
 ```
 
-> 本页描述现有生态的依赖关系。新出海产品按[产品独立架构原则](overseas/Product-Independence.md)选择需要的服务，默认独立管理身份映射、业务数据与订阅权益。
+> 图中 WorkOS 链路仅供[旧版维护](WorkOS.md)。出海产品按[产品独立架构原则](overseas/Product-Independence.md)选择需要的服务，独立管理身份映射、业务数据与订阅权益。
 
 箭头表示请求或写入方向。图中省略身份校验和返回值。行情及回测有独立的[数据路径](Research.md)。
 
@@ -33,14 +33,14 @@ flowchart LR
 
 ## 三种不同的上下文
 
-**运行中的上下文**由执行引擎组织，用于决定下一步请求哪些工具。云端 Agent 当前公开实现通过 [Framework 装配入口](https://github.com/zmzai-cloud/zmzai-workos/blob/main/apps/agent/framework/server/context.ts)组织运行能力。桌面端有独立的[启动入口](https://github.com/zmzai-cloud/zmzai-code/blob/main/muzhi-start.mjs)。
+**运行中的上下文**由执行引擎组织，用于决定下一步请求哪些工具。旧版 WorkOS 的执行服务见 [apps/agent](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent)。桌面端有独立的[启动入口](https://github.com/zmzai-cloud/zmzai-code/blob/main/muzhi-start.mjs)。
 
 **会话与成果**可以在任务结束后继续打开。云端会话、运行记录和审批由 Agent 管理。WorkOS 管理笔记、待办和动作记录。重新显示一段消息无需重新执行一次工具。
 
-**长期记忆**为后续会话补充相关背景。Agent 的[可选记忆机制](https://github.com/zmzai-cloud/zmzai-workos/tree/main/apps/agent)按工作区分开召回和保存。记忆服务不可用时，对话仍可继续。查当前待办是否完成，应回到 WorkOS 读取实际状态。
+**长期记忆**为后续会话补充相关背景。使用 Memory 时先确认[自托管或托管实例](Platform.md#memory)与授权范围。旧版 WorkOS 的记忆功能可选，按工作区召回和保存。记忆服务不可用时，对话仍可继续。查待办是否完成，应回到 WorkOS 读取实际状态。
 
-## 改动跨越多个仓库时
+## 改动跨越多个服务时
 
 以“允许用户在对话中修改已有笔记”为例。先在 WorkOS 明确所有权和版本冲突的处理，再在 Agent 检查工具和审批，最后回到 WorkOS 确认刷新后成果一致。只改变消息样式时，通常只需检查展示与事件适配。
 
-[云端单引擎提案（评审中）](Proposals.md) · [查看一次完整对话](WorkOS.md) · [按组件找代码](Repositories.md)
+[云端单引擎历史提案](Proposals.md) · [回看旧版对话](WorkOS.md) · [按组件找代码](Repositories.md)
