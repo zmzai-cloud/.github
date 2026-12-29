@@ -24,6 +24,7 @@ flowchart LR
 | 接手一个跨仓库需求 | [系统架构与数据归属](Architecture.md) | 找到持有原始记录的服务及消费方，再选测试范围 |
 | 新建或调整出海产品 | [产品独立架构原则](overseas/Product-Independence.md) · [立项与发布检查](overseas/Product-Independence.md#checks) | 核心任务能否独立完成，数据、账号和权益能否单独迁移，停用会影响谁 |
 | 跟进独立开发者出海计划 | [出海路线图](overseas/README.md) · [2027 逐月计划](overseas/2027.md) · [复盘](overseas/Reviews.md) | 区分现有样例、待验证的付费假设和实际进展 |
+| 维护个人品牌与全渠道分发 | [全渠道个人品牌矩阵](Brand-Channels.md) | 核对五大主阵地基线、在途 PR/投稿与真实用户反馈 |
 
 ## 三个容易混淆的地方
 
