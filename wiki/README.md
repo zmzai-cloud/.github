@@ -12,7 +12,7 @@ flowchart LR
 
 用 ZMZAI Code 修改本地项目，用 WorkOS 研究问题、执行任务和整理笔记。开发自己的应用时，可以通过 Relay 接入模型，在 Sandbox 中运行代码。
 
-[Ulanxx 主页](https://github.com/Ulanxx) · [知末智云官网](https://zmzai.cloud) · [全部仓库与职责](Repositories.md) · [架构提案与验收条件](Proposals.md) · [参与维护](Contributing.md)
+[Ulanxx 主页](https://github.com/Ulanxx) · [ZMZAI 官网](https://zmzai.cloud) · [全部仓库与职责](Repositories.md) · [架构提案与验收条件](Proposals.md) · [参与维护](Contributing.md)
 
 ## 从手头的任务开始
 

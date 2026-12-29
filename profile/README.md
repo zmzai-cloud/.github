@@ -1,6 +1,6 @@
 <div align="center">
 
-# ZMZAI · 知末智云
+# ZMZAI
 
 **Local-first, open-source AI tools — 本地优先的开源 AI 工具**
 
@@ -12,7 +12,7 @@
 
 ZMZAI builds **local-first, open-source AI tools** where your data stays on your machine and every AI answer can be traced back to its source.
 
-知末智云（zmzai.cloud）专注做**本地优先的开源 AI 工具**：数据留在你自己的电脑，每条 AI 结论都有出处可核对。
+ZMZAI（zmzai.cloud）专注做**本地优先的开源 AI 工具**：数据留在你自己的电脑，每条 AI 结论都有出处可核对。
 
 ## 🧩 Core Products · 核心开源产品
 
