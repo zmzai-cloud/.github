@@ -54,6 +54,6 @@ ZMZAI（zmzai.cloud）专注做**本地优先的开源 AI 工具**：数据留�
 
 <div align="center">
 
-<sub>知其末梢，智在云端。</sub>
+<sub>Local-first, open-source AI tools.</sub>
 
 </div>
